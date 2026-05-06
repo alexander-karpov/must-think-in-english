@@ -1,0 +1,15 @@
+{
+  "name": "pi-must-think-in-english",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Forces the model to reason in English by injecting a reminder before each agent turn",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "extension", "reasoning", "language"],
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  }
+}
